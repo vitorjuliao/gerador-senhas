@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="Gerador de jogos, Mega Sena, Loteria" />
+    <link
+      rel="shortcut icon"
+      href="./assets/icons8-cadeado-2-94.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Gerador de Jogos</title>
+  </head>
+  <body>
+    <img class="logo" src="./assets/logo.png" alt="Gerador de jogos logo" />
+
+    <main class="container-input">
+      <span>Ano: <span id="valor"></span></span>
+      <input
+        id="slider"
+        class="slider"
+        type="range"
+        min="2000"
+        max="2024"
+        value="2024"
+      />
+      <button id="button" class="button-cta" onclick="generatePassword()">
+        Gerar Jogo do Ano
+      </button>
+    </main>
+
+    <div
+      id="container-password"
+      class="container-password hide"
+      onclick="copyPassword()"
+    >
+      <span class="title">Seu jogo do ano <span id="ano-jogo"></span> foi:</span>
+      <span id="password" class="password"></span>
+      <span class="tooltip">Clique no jogo para copiar. 👆</span>
+    </div>
+
+    <script src="./js/scripts.js"></script>
+  </body>
+</html>
